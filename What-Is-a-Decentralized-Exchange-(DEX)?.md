@@ -8,7 +8,7 @@ On the other hand, decentralized exchanges (DEXs) have emerged as an alternative
 
 DEX platforms take a different approach to facilitating the buying and selling of digital assets. Instead of employing an intermediary organization to clear transactions, DEXs leverage the functionality of self-executing smart contracts. In the absence of intermediaries, DEXs take on a non-custodial framework in which you retain control of your private keys and cryptocurrency funds. Most DEXs have no counterparty risk, meaning they don’t have a risk of credit default, and do not follow Know Your Customer (KYC) or Anti-Money Laundering (AML) protocols.
 
-**## Advantages of DEXs**
+##**Advantages of DEXs**
 
 Even in the earliest stages of development, decentralized crypto exchanges offer advantages that impact digital asset custody and diversity, transactional trust, trading fees, and investor privacy.
 
@@ -18,19 +18,17 @@ Even in the earliest stages of development, decentralized crypto exchanges offer
 * Lower Fees: Decentralized exchanges function through the use of self-executing smart contracts. In the absence of an intermediary, DEXs use the same “gas” fee structure as the Ethereum blockchain they’re built on. DEXs charge a low fee, around 0.3% for exchanges like Uniswap. Although these fees fluctuate in response to the network utilization, they remain far lower than the costs incurred on centralized alternatives.
 * Privacy: Traders using decentralized exchanges don’t need to disclose their private keys because wallets are held externally, and the DEX is not liable for the funds. For the same reason, users aren’t typically required to complete KYC and AML procedures when using DEXs. While this may be advantageous in regards to convenience, it is potentially problematic from a legal perspective.
 
-**## Disadvantages of DEXs**
+##**Disadvantages of DEXs**
 
 The disadvantages that result from decentralized exchange use also present hurdles to widespread adoption. These shortcomings influence DEX scalability, user experience, market liquidity, and the mobility of capital.
 
-Scalability: Blockchain scalability depends on the number of transactions a network can process before reaching capacity. For instance, the Bitcoin network processes 4.6 transactions per second (TPS), while Ethereum achieves 15 TPS. Decentralized exchanges function using smart contracts that live on blockchain networks. As such, DEXs are bound by the limits of their underlying network infrastructure.
+* Scalability: Blockchain scalability depends on the number of transactions a network can process before reaching capacity. For instance, the Bitcoin network processes 4.6 transactions per second (TPS), while Ethereum achieves 15 TPS. Decentralized exchanges function using smart contracts that live on blockchain networks. As such, DEXs are bound by the limits of their underlying network infrastructure.
+* User Experience: DEXs are in early stages of development and can be challenging to use for those less familiar with decentralized blockchain technology. First, users need to familiarize themselves with external wallet platforms so they can interact with a DEX. Then, they must fund their wallet by transferring fiat or cryptocurrency. Finally, they need to link this wallet to the DEX interface to execute a trade. The process of depositing funds for trading is significantly more straightforward on a CEX.
+* Liquidity: Because DEXs are still relatively new and support diverse trading pairs, market segregation has a negative impact on market liquidity. Nevertheless, asset liquidity has been increasing remarkably with the growth of DeFi.
+* On and Off-Ramps: Current DEX technology does not facilitate the purchase of digital assets with fiat currency like USD, nor can you trade fiat or make withdrawals into your bank account. While stablecoin technology is emerging to replicate the role of fiat in the DeFi ecosystem, the lack of fiat on and off-ramps is a barrier to entry for novice users.
 
-User Experience: DEXs are in early stages of development and can be challenging to use for those less familiar with decentralized blockchain technology. First, users need to familiarize themselves with external wallet platforms so they can interact with a DEX. Then, they must fund their wallet by transferring fiat or cryptocurrency. Finally, they need to link this wallet to the DEX interface to execute a trade. The process of depositing funds for trading is significantly more straightforward on a CEX.
+## **Exchanges of the Future**
 
-Liquidity: Because DEXs are still relatively new and support diverse trading pairs, market segregation has a negative impact on market liquidity. Nevertheless, asset liquidity has been increasing remarkably with the growth of DeFi.
-
-On and Off-Ramps: Current DEX technology does not facilitate the purchase of digital assets with fiat currency like USD, nor can you trade fiat or make withdrawals into your bank account. While stablecoin technology is emerging to replicate the role of fiat in the DeFi ecosystem, the lack of fiat on and off-ramps is a barrier to entry for novice users.
-
-Exchanges of the Future
 Although centralized exchanges still dominate crypto markets and serve the needs of everyday crypto traders and investors, decentralized alternatives provide an interesting alternative. Through on-chain smart contracts, DEXs provide a trustless method of connecting buyers and sellers, and are offering new models of equitable involvement and governance for stakeholders. However, these platforms are still in their infancy, and further refinement of the user experience, development of the infrastructure, improved scaling mechanisms, and increasing connections to centralized crypto and legacy financial institutions will be necessary to ensure future adoption.
 
 [Source](https://www.gemini.com/cryptopedia/decentralized-exchange-crypto-dex)
