@@ -1,0 +1,1 @@
+Tentative (trade secret). Using this **free** method, which is accessible by anyone, will allow you to create artwork that is not only cool and unique, but also **yours** (no copyright, royalties, etc).
