@@ -18,7 +18,7 @@ Even in the earliest stages of development, decentralized crypto exchanges offer
 * Lower Fees: Decentralized exchanges function through the use of self-executing smart contracts. In the absence of an intermediary, DEXs use the same “gas” fee structure as the Ethereum blockchain they’re built on. DEXs charge a low fee, around 0.3% for exchanges like Uniswap. Although these fees fluctuate in response to the network utilization, they remain far lower than the costs incurred on centralized alternatives.
 * Privacy: Traders using decentralized exchanges don’t need to disclose their private keys because wallets are held externally, and the DEX is not liable for the funds. For the same reason, users aren’t typically required to complete KYC and AML procedures when using DEXs. While this may be advantageous in regards to convenience, it is potentially problematic from a legal perspective.
 
-##Disadvantages of DEXs
+## Disadvantages of DEXs
 
 The disadvantages that result from decentralized exchange use also present hurdles to widespread adoption. These shortcomings influence DEX scalability, user experience, market liquidity, and the mobility of capital.
 
@@ -27,7 +27,7 @@ The disadvantages that result from decentralized exchange use also present hurdl
 * Liquidity: Because DEXs are still relatively new and support diverse trading pairs, market segregation has a negative impact on market liquidity. Nevertheless, asset liquidity has been increasing remarkably with the growth of DeFi.
 * On and Off-Ramps: Current DEX technology does not facilitate the purchase of digital assets with fiat currency like USD, nor can you trade fiat or make withdrawals into your bank account. While stablecoin technology is emerging to replicate the role of fiat in the DeFi ecosystem, the lack of fiat on and off-ramps is a barrier to entry for novice users.
 
-##Exchanges of the Future
+## Exchanges of the Future
 
 Although centralized exchanges still dominate crypto markets and serve the needs of everyday crypto traders and investors, decentralized alternatives provide an interesting alternative. Through on-chain smart contracts, DEXs provide a trustless method of connecting buyers and sellers, and are offering new models of equitable involvement and governance for stakeholders. However, these platforms are still in their infancy, and further refinement of the user experience, development of the infrastructure, improved scaling mechanisms, and increasing connections to centralized crypto and legacy financial institutions will be necessary to ensure future adoption.
 
