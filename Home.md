@@ -1,1 +1,1 @@
-
+_This wiki is outdated. See: https://www.hikitoken.com/hiki-wiki_
